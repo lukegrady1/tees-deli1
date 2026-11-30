@@ -81,11 +81,11 @@ export const hours = {
  */
 export const serviceNotice: {
   body: string | null;
-  signature: string;
+  signature: string | null;
   until: string;
 } = {
   body: "Please note we will be closed Monday, November 30th. Thank you for your understanding.",
-  signature: "Tom",
+  signature: null,
   until: "2026-12-01T00:00:00-05:00",
 };
 

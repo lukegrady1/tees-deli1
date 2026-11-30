@@ -29,9 +29,11 @@ export function ServiceNotice() {
             <p className="text-[0.95rem] leading-relaxed text-espresso sm:text-base">
               {body}
             </p>
-            <p className="mt-2 font-display text-base font-semibold text-espresso">
-              &mdash; {signature}
-            </p>
+            {signature && (
+              <p className="mt-2 font-display text-base font-semibold text-espresso">
+                &mdash; {signature}
+              </p>
+            )}
           </div>
         </div>
       </Container>
