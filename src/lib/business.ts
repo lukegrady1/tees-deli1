@@ -67,14 +67,14 @@ export const hours = {
 } as const;
 
 /**
- * Time-boxed service notice, shown at the top of the homepage until `until`
+ * Time-boxed service notice, shown at the top of every site page until `until`
  * passes — then it stops rendering on its own, so it can't linger past the
  * closure and turn away customers once the deli is back to normal.
  *
  * `until` is an absolute instant with an explicit Eastern offset: the shop and
  * its customers are in Massachusetts but Netlify's servers run UTC, so a
  * date has to be pinned to local time or the notice would vanish around 7–8pm
- * the night before it should. The homepage revalidates every 60s, so expiry lands within the minute.
+ * the night before it should. The site layout revalidates every 60s, so expiry lands within the minute.
  *
  * TO EXTEND: move `until`. TO TAKE IT DOWN EARLY: set `body` to null.
  * Current notice: closed Monday, Nov 30, 2026 (owner asked Nov 29).

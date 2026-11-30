@@ -1,4 +1,3 @@
-import { ServiceNotice } from "@/components/ServiceNotice";
 import { Hero } from "@/components/sections/Hero";
 import { CateringBento } from "@/components/sections/CateringBento";
 import { SocialProof } from "@/components/sections/SocialProof";
@@ -17,7 +16,6 @@ export const revalidate = 60;
 export default function Home() {
   return (
     <>
-      <ServiceNotice />
       <Hero />
       {/* Specials sit right under the hero: it's what regulars come back for. */}
       <DailySpecials tone="sand" />

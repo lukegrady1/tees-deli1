@@ -3,11 +3,12 @@ import { serviceNotice } from "@/lib/business";
 import { Container } from "@/components/ui/Container";
 
 /**
- * Temporary service notice banner, above the hero so it's the first thing read.
+ * Temporary service notice banner, under the header on every site page so it's
+ * the first thing read.
  *
  * Server-rendered (not client) so the text is in the HTML for crawlers and
  * shows without a hydration flash. The expiry check runs at render time and the
- * homepage revalidates every 60s — see `serviceNotice` for the date handling.
+ * site layout revalidates every 60s — see `serviceNotice` for the date handling.
  */
 export function ServiceNotice() {
   const { body, signature, until } = serviceNotice;

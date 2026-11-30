@@ -3,6 +3,14 @@ import { Footer } from "@/components/Footer";
 import { MobileActionBar } from "@/components/MobileActionBar";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { LocalBusinessJsonLd } from "@/components/JsonLd";
+import { ServiceNotice } from "@/components/ServiceNotice";
+
+/**
+ * The service notice expires on its own at render time, so every site page has
+ * to re-render periodically or a static page would keep showing it until the
+ * next deploy. The homepage already used 60s for the specials flyer.
+ */
+export const revalidate = 60;
 
 /**
  * Chrome for the customer-facing site. /admin sits outside this group on
@@ -19,7 +27,10 @@ export default function SiteLayout({
       <LocalBusinessJsonLd />
       <ScrollToTop />
       <Header />
-      <main className="relative z-10 flex-1">{children}</main>
+      <main className="relative z-10 flex-1">
+        <ServiceNotice />
+        {children}
+      </main>
       <Footer />
       <MobileActionBar />
     </div>
