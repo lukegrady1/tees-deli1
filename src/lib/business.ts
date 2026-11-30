@@ -84,7 +84,7 @@ export const serviceNotice: {
   signature: string;
   until: string;
 } = {
-  body: "Please note: we will be closed this Monday, November 30. Thank you for your understanding and continued patronage.",
+  body: "Please note we will be closed Monday, November 30th. Thank you for your understanding.",
   signature: "Tom",
   until: "2026-12-01T00:00:00-05:00",
 };
