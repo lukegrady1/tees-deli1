@@ -70,7 +70,7 @@ export default function CateringPage() {
               </div>
               <figcaption className="mt-3 text-center text-sm text-stone">
                 Our printed services sheet &mdash; call or text{" "}
-                {business.phone.display} for anything on it.
+                <a href={`tel:${business.phone.tel}`}>{business.phone.display}</a> for anything on it.
               </figcaption>
             </figure>
           </Reveal>
