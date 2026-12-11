@@ -4,6 +4,8 @@ import { MobileActionBar } from "@/components/MobileActionBar";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { LocalBusinessJsonLd } from "@/components/JsonLd";
 import { ServiceNotice } from "@/components/ServiceNotice";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { SiteAnalytics } from "@/components/SiteAnalytics";
 
 /**
  * The service notice expires on its own at render time, so every site page has
@@ -25,6 +27,8 @@ export default function SiteLayout({
     // overlaps content.
     <div className="flex min-h-full flex-1 flex-col pb-20 lg:pb-0">
       <LocalBusinessJsonLd />
+      <SiteAnalytics />
+      {process.env.NEXT_PUBLIC_GA_ID && <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />}
       <ScrollToTop />
       <Header />
       <main className="relative z-10 flex-1">

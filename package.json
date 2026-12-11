@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@netlify/blobs": "^10.7.9",
+    "@next/third-parties": "16.2.9",
     "@phosphor-icons/react": "^2.1.10",
     "motion": "^12.40.0",
     "next": "16.2.9",
